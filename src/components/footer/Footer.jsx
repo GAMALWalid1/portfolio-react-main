@@ -8,7 +8,7 @@ import './footer.css'
 function Footer() {
   return (
     <footer>
-      <a href="#" className='footer_logo'>RedaTech</a>
+      <a href="#" className='footer_logo'>GAMAL</a>
 
       <ul className='permalinks'>
         <li><a href="#">Home</a></li>
